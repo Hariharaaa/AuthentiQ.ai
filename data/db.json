@@ -1,0 +1,354 @@
+{
+  "documents": [
+    {
+      "id": "2d058259-61d5-44f0-9582-fb937c6611c0",
+      "filename": "dummy_upload.txt",
+      "type": "text/plain",
+      "size": 39,
+      "url": "/uploads/1770480406250-dummy_upload.txt",
+      "createdAt": 1770480406285
+    },
+    {
+      "id": "a6e42726-58fe-463e-805f-72a259f2d513",
+      "filename": "Harishram_Balamurugan_4946536_page-0001.jpg",
+      "type": "image/jpeg",
+      "size": 460597,
+      "url": "/uploads/1770480480915-Harishram_Balamurugan_4946536_page-0001.jpg",
+      "createdAt": 1770480480923
+    },
+    {
+      "id": "bb3d4a95-6dac-42d9-8fef-32d84f6b9e94",
+      "filename": "AuthentiQ_compressed.pdf",
+      "type": "application/pdf",
+      "size": 1397921,
+      "url": "/uploads/1770481890376-AuthentiQ_compressed.pdf",
+      "createdAt": 1770481890403
+    },
+    {
+      "id": "95543595-2a62-498f-a29f-5819e008559c",
+      "filename": "report.pdf",
+      "type": "application/pdf",
+      "size": 212646,
+      "url": "/uploads/1770528910516-report.pdf",
+      "createdAt": 1770528910518
+    },
+    {
+      "id": "2455c15b-d730-4271-bc72-f4a9b31ce076",
+      "filename": "(44731004)matlab certificate.pdf",
+      "type": "application/pdf",
+      "size": 78585,
+      "url": "/uploads/1770536998854-(44731004)matlab_certificate.pdf",
+      "createdAt": 1770536998855
+    },
+    {
+      "id": "3848070d-9b2f-4b52-a19d-cf52e19b1569",
+      "filename": "gdg.pdf",
+      "type": "application/pdf",
+      "size": 215185,
+      "url": "/uploads/1770537009984-gdg.pdf",
+      "createdAt": 1770537009985
+    },
+    {
+      "id": "ad2a3b3c-c5a0-4ad3-ae12-4f3d08e962e4",
+      "filename": "(44731004)matlab certificate.pdf",
+      "type": "application/pdf",
+      "mimeType": "application/pdf",
+      "size": 78585,
+      "url": "/uploads/1770537263660-(44731004)matlab_certificate.pdf",
+      "filePath": "/uploads/1770537263660-(44731004)matlab_certificate.pdf",
+      "uploadedAt": 1770537263661,
+      "createdAt": 1770537263661
+    },
+    {
+      "id": "4834e915-a83a-4a1c-86a4-9110a36835f3",
+      "filename": "(44731004)matlab certificate.pdf",
+      "type": "application/pdf",
+      "mimeType": "application/pdf",
+      "size": 78585,
+      "url": "/uploads/1770554252927-(44731004)matlab_certificate.pdf",
+      "filePath": "/uploads/1770554252927-(44731004)matlab_certificate.pdf",
+      "uploadedAt": 1770554252929,
+      "createdAt": 1770554252929
+    },
+    {
+      "id": "63589dc9-997c-4032-a1d5-5c7b46749935",
+      "filename": "(44731004)matlab certificate.pdf",
+      "type": "application/pdf",
+      "mimeType": "application/pdf",
+      "size": 78585,
+      "url": "/uploads/1771574138404-(44731004)matlab_certificate.pdf",
+      "filePath": "/uploads/1771574138404-(44731004)matlab_certificate.pdf",
+      "uploadedAt": 1771574138407,
+      "createdAt": 1771574138407
+    },
+    {
+      "id": "ca668b14-3eed-4f88-b748-564b01927651",
+      "filename": "WhatsApp Image 2026-02-18 at 6.50.27 PM.jpeg",
+      "type": "image/jpeg",
+      "mimeType": "image/jpeg",
+      "size": 87624,
+      "url": "/uploads/1771587327164-WhatsApp_Image_2026-02-18_at_6.50.27_PM.jpeg",
+      "filePath": "/uploads/1771587327164-WhatsApp_Image_2026-02-18_at_6.50.27_PM.jpeg",
+      "uploadedAt": 1771587327166,
+      "createdAt": 1771587327166
+    },
+    {
+      "id": "7f225a5c-8c0d-46cd-8e30-981e10121373",
+      "filename": "mnn8z2aql8d1n0ap8ln0.jpg",
+      "type": "image/jpeg",
+      "mimeType": "image/jpeg",
+      "size": 546793,
+      "url": "/uploads/1771588750289-mnn8z2aql8d1n0ap8ln0.jpg",
+      "filePath": "/uploads/1771588750289-mnn8z2aql8d1n0ap8ln0.jpg",
+      "uploadedAt": 1771588750290,
+      "createdAt": 1771588750290
+    },
+    {
+      "id": "90ce236b-3d1e-4340-82b8-18d52c4c0dc0",
+      "filename": "WhatsApp Image 2026-02-18 at 6.50.27 PM.jpeg",
+      "type": "image/jpeg",
+      "mimeType": "image/jpeg",
+      "size": 87624,
+      "url": "/uploads/1771588804985-WhatsApp_Image_2026-02-18_at_6.50.27_PM.jpeg",
+      "filePath": "/uploads/1771588804985-WhatsApp_Image_2026-02-18_at_6.50.27_PM.jpeg",
+      "uploadedAt": 1771588804987,
+      "createdAt": 1771588804987
+    },
+    {
+      "id": "887a0b5d-5ac4-4c11-b0b1-44e6751e9385",
+      "filename": "(44731004)matlab certificate.pdf",
+      "type": "application/pdf",
+      "mimeType": "application/pdf",
+      "size": 78585,
+      "url": "/uploads/1771604527341-(44731004)matlab_certificate.pdf",
+      "filePath": "/uploads/1771604527341-(44731004)matlab_certificate.pdf",
+      "uploadedAt": 1771604527343,
+      "createdAt": 1771604527343
+    },
+    {
+      "id": "4f316d2c-5465-4c5d-b2ce-28f00b782e85",
+      "filename": "Internship Completion Certificate-Guruyugan Karthik (1).pdf",
+      "type": "application/pdf",
+      "mimeType": "application/pdf",
+      "size": 666251,
+      "url": "/uploads/1771606143336-Internship_Completion_Certificate-Guruyugan_Karthik_(1).pdf",
+      "filePath": "/uploads/1771606143336-Internship_Completion_Certificate-Guruyugan_Karthik_(1).pdf",
+      "uploadedAt": 1771606143338,
+      "createdAt": 1771606143338
+    },
+    {
+      "id": "ca82ec45-f161-4049-9638-ab29e6a2406e",
+      "filename": "(44731004)matlab certificate.pdf",
+      "type": "application/pdf",
+      "mimeType": "application/pdf",
+      "size": 352610,
+      "url": "/uploads/1771725596863-(44731004)matlab_certificate.pdf",
+      "filePath": "/uploads/1771725596863-(44731004)matlab_certificate.pdf",
+      "uploadedAt": 1771725596867,
+      "createdAt": 1771725596867
+    }
+  ],
+  "verifications": [
+    {
+      "id": "43a98b1c-a497-49b1-a203-80bb0db0383e",
+      "documentId": "a6e42726-58fe-463e-805f-72a259f2d513",
+      "trustScore": 81,
+      "riskFactors": "[\"Potential font inconsistency detected.\"]",
+      "aiSummary": "Issues found: Potential font inconsistency detected.",
+      "verifiedAt": 1770480483429
+    },
+    {
+      "id": "2ae8ea1e-30c0-4452-80de-593d98e6d80c",
+      "documentId": "bb3d4a95-6dac-42d9-8fef-32d84f6b9e94",
+      "trustScore": 67,
+      "riskFactors": "[\"Potential font inconsistency detected.\",\"Name mismatch with reference database.\",\"Image compression artifacts suggest editing.\"]",
+      "aiSummary": "Issues found: Potential font inconsistency detected. Name mismatch with reference database. Image compression artifacts suggest editing.",
+      "verifiedAt": 1770481892499
+    },
+    {
+      "id": "ef76dd0e-4e72-40f9-afbc-855938574a7f",
+      "documentId": "95543595-2a62-498f-a29f-5819e008559c",
+      "trustScore": 95,
+      "riskFactors": "[]",
+      "aiSummary": "Document appears authentic.",
+      "verifiedAt": 1770528912381
+    },
+    {
+      "id": "d801de52-953d-45f3-a24a-50aee3aeda9b",
+      "documentId": "ad2a3b3c-c5a0-4ad3-ae12-4f3d08e962e4",
+      "trustScore": 80,
+      "riskFactors": "[\"Potential font inconsistency detected.\"]",
+      "aiSummary": "Issues found: Potential font inconsistency detected.",
+      "suspiciousHighlights": "[]",
+      "documentText": "Document Analysis Request\nFilename: (44731004)matlab certificate.pdf\nType: application/pdf\nSize: 78585 bytes\nUpload Date: 2026-02-08T07:54:23.661Z\n\nPlease analyze this document for authenticity and potential fraud indicators.",
+      "verifiedAt": 1770537270963
+    },
+    {
+      "id": "1307c1ec-bcb1-41c7-af31-231ef80fdb64",
+      "documentId": "4834e915-a83a-4a1c-86a4-9110a36835f3",
+      "trustScore": 89,
+      "riskFactors": "[{\"issue\":\"Potential font inconsistency detected\",\"evidence\":\"Visual analysis\",\"severity\":\"low\"}]",
+      "aiSummary": "1 potential issues detected",
+      "positiveSignals": "[]",
+      "confidence": 75,
+      "documentText": "Document Analysis Request\nFilename: (44731004)matlab certificate.pdf\nType: application/pdf\nSize: 78585 bytes\nUpload Date: 2026-02-08T12:37:32.929Z\n\nPlease analyze this document for authenticity and potential fraud indicators.",
+      "verifiedAt": 1770554258303
+    },
+    {
+      "id": "904c7e23-754d-456d-809c-a1e28f76f300",
+      "documentId": "63589dc9-997c-4032-a1d5-5c7b46749935",
+      "trustScore": 76,
+      "riskFactors": "[{\"issue\":\"Potential font inconsistency detected\",\"evidence\":\"Visual analysis\",\"severity\":\"low\"},{\"issue\":\"Name mismatch with reference database\",\"evidence\":\"Database comparison\",\"severity\":\"medium\"}]",
+      "aiSummary": "2 potential issues detected",
+      "positiveSignals": "[]",
+      "confidence": 75,
+      "documentText": "Document Analysis Request\nFilename: (44731004)matlab certificate.pdf\nType: application/pdf\nSize: 78585 bytes\nUpload Date: 2026-02-20T07:55:38.407Z\n\nPlease analyze this document for authenticity and potential fraud indicators.",
+      "verifiedAt": 1771574140996
+    },
+    {
+      "id": "a8761525-aee6-4819-a943-ee7289217c09",
+      "documentId": "ca668b14-3eed-4f88-b748-564b01927651",
+      "trustScore": 70,
+      "riskFactors": "[{\"issue\":\"Potential font inconsistency detected\",\"evidence\":\"Visual analysis\",\"severity\":\"low\"},{\"issue\":\"Name mismatch with reference database\",\"evidence\":\"Database comparison\",\"severity\":\"medium\"}]",
+      "aiSummary": "2 potential issues detected",
+      "positiveSignals": "[]",
+      "confidence": 75,
+      "documentText": "Document Analysis Request\nFilename: WhatsApp Image 2026-02-18 at 6.50.27 PM.jpeg\nType: image/jpeg\nSize: 87624 bytes\nUpload Date: 2026-02-20T11:35:27.166Z\n\nPlease analyze this document for authenticity and potential fraud indicators.",
+      "verifiedAt": 1771587329677
+    },
+    {
+      "id": "e26252c0-ff2d-42a8-b4ca-e24357279e9a",
+      "documentId": "7f225a5c-8c0d-46cd-8e30-981e10121373",
+      "trustScore": 77,
+      "riskFactors": "[{\"issue\":\"Potential font inconsistency detected\",\"evidence\":\"Visual analysis\",\"severity\":\"low\"},{\"issue\":\"Name mismatch with reference database\",\"evidence\":\"Database comparison\",\"severity\":\"medium\"}]",
+      "aiSummary": "2 potential issues detected",
+      "positiveSignals": "[]",
+      "confidence": 75,
+      "documentText": "Document Analysis Request\nFilename: mnn8z2aql8d1n0ap8ln0.jpg\nType: image/jpeg\nSize: 546793 bytes\nUpload Date: 2026-02-20T11:59:10.290Z\n\nPlease analyze this document for authenticity and potential fraud indicators.",
+      "verifiedAt": 1771588756399
+    },
+    {
+      "id": "fca232ab-7b7a-43d2-87c1-72f4473097a6",
+      "documentId": "90ce236b-3d1e-4340-82b8-18d52c4c0dc0",
+      "trustScore": 80,
+      "riskFactors": "[{\"issue\":\"Missing official seal or watermark\",\"evidence\":\"The document does not contain any visible official seal, stamp, or watermark that would typically be present on a government-issued vaccination certificate.\",\"severity\":\"low\"},{\"issue\":\"Unusual formatting of date\",\"evidence\":\"The date is formatted as 'YYYY-MM-DD' which is not the typical format used for official documents in this region.\",\"severity\":\"low\"}]",
+      "aiSummary": "The document appears to be a valid COVID-19 vaccination certificate, but there are some minor formatting issues that raise a low level of concern.",
+      "positiveSignals": "[\"The document contains the expected information for a COVID-19 vaccination certificate, including the recipient's name, vaccine details, and batch number.\",\"The layout and structure of the document appear to be consistent with other vaccination certificates from this issuing authority.\"]",
+      "confidence": 80,
+      "documentText": "Document Analysis Request\nFilename: WhatsApp Image 2026-02-18 at 6.50.27 PM.jpeg\nType: image/jpeg\nSize: 87624 bytes\nUpload Date: 2026-02-20T12:00:04.987Z\n\nPlease analyze this document for authenticity and potential fraud indicators.",
+      "verifiedAt": 1771588809658
+    },
+    {
+      "id": "e3054ab3-5b7d-4bb4-9707-c45233f7377a",
+      "documentId": "887a0b5d-5ac4-4c11-b0b1-44e6751e9385",
+      "trustScore": null,
+      "riskFactors": "[{\"issue\":\"Unusual issue date\",\"evidence\":\"Text snippet: \\\"Issued on: 2026-02-20\\\" - The issue date of 2026-02-20 is in the future, which is atypical for an official certificate.\",\"severity\":\"medium\",\"category\":\"Date\"}]",
+      "aiSummary": "The document appears to be a valid MATLAB certificate with minor formatting issues.",
+      "positiveSignals": "[\"Formal certificate layout with header and issuer information\",\"Presence of certificate number and serial number\",\"Inclusion of recipient name and course details\"]",
+      "confidence": 90,
+      "documentText": "Document Analysis Request\nFilename: (44731004)matlab certificate.pdf\nType: application/pdf\nSize: 78585 bytes\nUpload Date: 2026-02-20T16:22:07.343Z\n\nPlease analyze this document for authenticity and potential fraud indicators.",
+      "verifiedAt": 1771604531573
+    },
+    {
+      "id": "26e3c1e8-a4ff-4ea1-bc86-2ddcf48c8815",
+      "documentId": "ca82ec45-f161-4049-9638-ab29e6a2406e",
+      "trustScore": 90,
+      "riskFactors": "[{\"issue\":\"Future date\",\"evidence\":\"Text snippet: \\\"Issued on February 22, 2026\\\" - The issue date of the certificate is in the future, which is unusual for a valid document.\",\"severity\":\"medium\",\"category\":\"Date\"}]",
+      "aiSummary": "The document appears to be a valid MATLAB certificate with minor formatting issues.",
+      "positiveSignals": "[\"Formal certificate layout with header, issuer, and recipient information\",\"Presence of an official MATLAB logo and branding\",\"Inclusion of a unique certificate number\"]",
+      "confidence": 90,
+      "documentText": "Document Analysis Request\nFilename: (44731004)matlab certificate.pdf\nType: application/pdf\nSize: 352610 bytes\nUpload Date: 2026-02-22T01:59:56.867Z\n\nPlease analyze this document for authenticity and potential fraud indicators.",
+      "verifiedAt": 1771725609260
+    }
+  ],
+  "blocks": [
+    {
+      "id": "b4d7d58b-7117-4626-9cd2-b73d41fad7eb",
+      "verificationId": "43a98b1c-a497-49b1-a203-80bb0db0383e",
+      "hash": "04d23ab639ecf4196b59e039cbecaae1938c4088982432695f5edb5e753138dc",
+      "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "nonce": 3,
+      "timestamp": 1770480483434
+    },
+    {
+      "id": "083f5325-b0e4-44ae-95da-981d0180e35f",
+      "verificationId": "2ae8ea1e-30c0-4452-80de-593d98e6d80c",
+      "hash": "0f88338e164243752ea66db519606ea65f97ae817ee57bf1bdb50b7660496648",
+      "previousHash": "04d23ab639ecf4196b59e039cbecaae1938c4088982432695f5edb5e753138dc",
+      "nonce": 77,
+      "timestamp": 1770481892512
+    },
+    {
+      "id": "5b42c77f-3bea-4d92-8e2d-dd496265afb1",
+      "verificationId": "ef76dd0e-4e72-40f9-afbc-855938574a7f",
+      "hash": "001aac5b5dddfec7af0ddeaba981ff5f44ba965c08315e34579bd0f9dabeaf98",
+      "previousHash": "07b84ad3a68fb4569f0802fe5e9571fd47bfeebdc94214812ef0c8a1906f876c",
+      "nonce": 8,
+      "timestamp": 1770528912383
+    },
+    {
+      "id": "d4cbf1d3-6e73-421e-b766-006767ae7070",
+      "verificationId": "d801de52-953d-45f3-a24a-50aee3aeda9b",
+      "hash": "0b6f92608e4e985eb39c40865419dbb7656f0247c6917a2d2f6f047b7a32e11b",
+      "previousHash": "0162dbb84f1d434d66ad2e453d9bdec4cf8666db5cb126b9fbfabd879c005e94",
+      "nonce": 7,
+      "timestamp": 1770537270964
+    },
+    {
+      "id": "c701e45d-2531-4967-aa3a-8e1d05e07cf3",
+      "verificationId": "1307c1ec-bcb1-41c7-af31-231ef80fdb64",
+      "hash": "0a0457cfc7dddce634bd8b975442d49981df29971b36509bf623d308184300a1",
+      "previousHash": "0b6f92608e4e985eb39c40865419dbb7656f0247c6917a2d2f6f047b7a32e11b",
+      "nonce": 33,
+      "timestamp": 1770554258305
+    },
+    {
+      "id": "d1f076a6-ae43-4162-b8e1-aecb6e947bb1",
+      "verificationId": "904c7e23-754d-456d-809c-a1e28f76f300",
+      "hash": "0a22b37e3a7f9907962c3704c8fec29fad5f477d5811a748f86802ea74547416",
+      "previousHash": "0a0457cfc7dddce634bd8b975442d49981df29971b36509bf623d308184300a1",
+      "nonce": 7,
+      "timestamp": 1771574140997
+    },
+    {
+      "id": "70994ed7-5e6e-44c3-89be-819931a6cea8",
+      "verificationId": "a8761525-aee6-4819-a943-ee7289217c09",
+      "hash": "04efc409dfccc87b47d400143b0955a420baa3beee1dd83655f34ad218474df3",
+      "previousHash": "0a22b37e3a7f9907962c3704c8fec29fad5f477d5811a748f86802ea74547416",
+      "nonce": 5,
+      "timestamp": 1771587329679
+    },
+    {
+      "id": "8f06a028-f7b1-4bbb-845b-c1294da4db66",
+      "verificationId": "e26252c0-ff2d-42a8-b4ca-e24357279e9a",
+      "hash": "0a43f375be10768fe91cb851e5ae6e081b02f188b73038435e421ebb92eac15b",
+      "previousHash": "04efc409dfccc87b47d400143b0955a420baa3beee1dd83655f34ad218474df3",
+      "nonce": 60,
+      "timestamp": 1771588756400
+    },
+    {
+      "id": "94343551-0562-4818-a663-c3859c83cae0",
+      "verificationId": "fca232ab-7b7a-43d2-87c1-72f4473097a6",
+      "hash": "0bd81f3536276feaaf7218991cc70ac153d1e52605f128ce30308ed9035359ee",
+      "previousHash": "0a43f375be10768fe91cb851e5ae6e081b02f188b73038435e421ebb92eac15b",
+      "nonce": 5,
+      "timestamp": 1771588809659
+    },
+    {
+      "id": "4d4d6fbb-d2e1-47e1-bbfc-6d9a1e2b617c",
+      "verificationId": "e3054ab3-5b7d-4bb4-9707-c45233f7377a",
+      "hash": "0b63a7b5ec3e288273d7bb5f5f0a9a8cb1c63aec96bc920fcb3be7ab10953b02",
+      "previousHash": "0bd81f3536276feaaf7218991cc70ac153d1e52605f128ce30308ed9035359ee",
+      "nonce": 21,
+      "timestamp": 1771604531574
+    },
+    {
+      "id": "bcc8ec5d-2e2f-4ec4-98f6-1df4a10409f7",
+      "verificationId": "26e3c1e8-a4ff-4ea1-bc86-2ddcf48c8815",
+      "hash": "0abd3ced843c419c0771cec2c4da5efb23546100368591d9d00683ec27bf1e84",
+      "previousHash": "037782494ae6378f6b9f9854a88f5da3e62ab235d3bbfd199184efb3e1b4a4d5",
+      "nonce": 8,
+      "timestamp": 1771725609263
+    }
+  ]
+}

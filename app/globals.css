@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #050511;
+  --color-background-secondary: #0a0f1e;
+  --color-foreground: #ffffff;
+
+  --color-accent: #00d9ff;
+  --color-accent-purple: #bd00ff;
+  --color-accent-blue: #007bff;
+
+  --color-glass-border: rgba(255, 255, 255, 0.15);
+  --color-glass-surface: rgba(255, 255, 255, 0.08);
+
+  --color-status-warning: #ff9500;
+  --color-status-danger: #ff3b30;
+  --color-status-success: #00ff88;
+
+  --font-sans: var(--font-inter);
+}
+
+:root {
+  --background: #050511;
+  --foreground: #ffffff;
+}
+
+html {
+  background-color: #000000; /* Matches LiveBackground */
+}
+
+body {
+  background-color: transparent; /* Allow LiveBackground to show */
+  color: var(--foreground);
+
+  font-family: var(--font-sans), sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Glassmorphism Utilities */
+.glass-panel {
+  background: rgba(25, 30, 45, 0.4);
+  backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow:
+    inset 0 0 20px rgba(255, 255, 255, 0.02),
+    0 8px 32px rgba(0, 0, 0, 0.4);
+  border-radius: 20px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-panel:hover {
+  background: rgba(30, 35, 55, 0.5);
+  border-color: rgba(0, 217, 255, 0.2);
+  box-shadow:
+    inset 0 0 20px rgba(255, 255, 255, 0.05),
+    0 12px 40px rgba(0, 0, 0, 0.5),
+    0 0 15px rgba(0, 217, 255, 0.1);
+}
+
+.glass-panel-heavy {
+  background: rgba(15, 20, 35, 0.6);
+  backdrop-filter: blur(30px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: inset 0 0 30px rgba(0, 0, 0, 0.5);
+  border-radius: 24px;
+}
+
+.text-glow {
+  text-shadow: 0 0 10px rgba(0, 217, 255, 0.5);
+}
+
+.glass-badge {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(5px);
+}
